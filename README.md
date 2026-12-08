@@ -15,6 +15,13 @@
 
 </div>
 
+🎓 Información del estudiante
+Este laboratorio fue desarrollado por:
+
+Nombre: Hanna Licona
+Curso: Desarrollo Web
+Instructor del laboratorio: Ing. Irina Fong
+
 ---
 
 ## 📑 Índice
